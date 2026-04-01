@@ -1,10 +1,14 @@
-[gd_scene load_steps=3 format=3 uid="uid://jmjcsg2jrcnw"]
+[gd_scene load_steps=6 format=3 uid="uid://jmjcsg2jrcnw"]
 
+[ext_resource type="Script" uid="uid://b4gpwg0krot28" path="res://levels/level_test.gd" id="1_eu8vo"]
 [ext_resource type="PackedScene" uid="uid://ddpqs810xy3lm" path="res://entities/player/player.tscn" id="1_iho50"]
+[ext_resource type="PackedScene" uid="uid://cvqjj20iss5nj" path="res://interactables/items/sword_pickup.tscn" id="2_3wh16"]
+[ext_resource type="PackedScene" uid="uid://bc3rwcwhsygyo" path="res://entities/enemies/enemy.tscn" id="3_4w0vo"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_3wh16"]
 
 [node name="LevelTest" type="Node2D"]
+script = ExtResource("1_eu8vo")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="."]
 
@@ -17,3 +21,9 @@ offset_bottom = 5.0
 
 [node name="Player" parent="." instance=ExtResource("1_iho50")]
 position = Vector2(10, -18)
+
+[node name="SwordPickup" parent="." instance=ExtResource("2_3wh16")]
+position = Vector2(490, -8)
+
+[node name="Enemy" parent="." instance=ExtResource("3_4w0vo")]
+position = Vector2(763, -16)

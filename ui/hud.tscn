@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://bvy141opc7ka8"]
+
+[ext_resource type="Script" uid="uid://cht8hskdiqet0" path="res://hud.gd" id="1_rbyyf"]
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_276te"]
+color = Color(1, 0, 0, 1)
+
+[node name="hud" type="CanvasLayer"]
+script = ExtResource("1_rbyyf")
+
+[node name="HealthBar" type="ProgressBar" parent="."]
+offset_left = 19.0
+offset_top = 93.0
+offset_right = 217.0
+offset_bottom = 120.0
+theme_override_styles/fill = SubResource("StyleBoxLine_276te")

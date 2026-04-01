@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://cvqjj20iss5nj"]
+
+[ext_resource type="Script" uid="uid://qom2eovwvkl3" path="res://interactables/items/sword_pickup.gd" id="1_to84h"]
+[ext_resource type="Texture2D" uid="uid://cjs7ryjccemr7" path="res://assets/Items/Weapons/Sword3.png" id="2_6oxjt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6r6tp"]
+size = Vector2(128.75, 117.5)
+
+[node name="SwordPickup" type="Area2D"]
+collision_mask = 2
+script = ExtResource("1_to84h")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("2_6oxjt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+scale = Vector2(0.15, 0.15)
+shape = SubResource("RectangleShape2D_6r6tp")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
