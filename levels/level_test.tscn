@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://jmjcsg2jrcnw"]
+
+[ext_resource type="PackedScene" uid="uid://ddpqs810xy3lm" path="res://entities/player/player.tscn" id="1_iho50"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_3wh16"]
+
+[node name="LevelTest" type="Node2D"]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+shape = SubResource("WorldBoundaryShape2D_3wh16")
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D"]
+offset_right = 1146.0
+offset_bottom = 5.0
+
+[node name="Player" parent="." instance=ExtResource("1_iho50")]
+position = Vector2(10, -18)
